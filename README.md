@@ -299,6 +299,18 @@ For detailed technical specifications, explore the [`docs/`](docs/) directory:
 
 ---
 
+## 💖 Support & Micro-Donations
+
+I am Jetti Hrushikesh ([@OnlyBugs05](https://x.com/OnlyBugs05)), a 13-year-old 8th grader from Hyderabad, India, building open-source developer infrastructure and performance tooling for Solana.
+
+If `sol-flame` helped you trace Compute Unit hotspots, optimize your Anchor programs, or if you'd like to support my work and open-source tooling development:
+
+- **Solana Wallet (SOL / USDC):** `8mE5UyT7BmsUGeBWLVZhgjbWFtt5sx2JRZniYfcYdQMW`
+
+Any support directly helps cover living expenses and ensures continuous development of open-source developer tooling for the Solana ecosystem.
+
+---
+
 ## 📄 License
 
 Dual-licensed under either of:
