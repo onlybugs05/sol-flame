@@ -297,6 +297,11 @@ For detailed technical specifications, explore the [`docs/`](docs/) directory:
 - [32KB Heap Sentinel Guide](docs/HEAP_SENTINEL.md) &mdash; Runtime bump allocator tracking and Solana 32KB heap boundary enforcement.
 - [Anchor vs Pinocchio Benchmarks](docs/BENCHMARKS.md) &mdash; Empirical case study demonstrating >57% CU reduction via zero-copy optimization.
 
+### Related Solana Tooling & Guides
+- **Free SOL ↔ Lamports, Rent & Priority Fee Calculator:** [onlybugs05.xyz/tools/solana-unit-converter/](https://onlybugs05.xyz/tools/solana-unit-converter/)
+- **Pure-Rust PDA Derivation & Ed25519 Curve Check Guide:** [onlybugs05.xyz/posts/solana-pda-ed25519-curve-check-rust/](https://onlybugs05.xyz/posts/solana-pda-ed25519-curve-check-rust/)
+- **SolTerm — Pure-Rust Solana TUI & `--json` CLI:** [kits.onlybugs05.xyz/solterm-rust-solana-tui/](https://kits.onlybugs05.xyz/solterm-rust-solana-tui/)
+
 ---
 
 ## 💖 Support & Micro-Donations
