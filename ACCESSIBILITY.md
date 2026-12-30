@@ -25,4 +25,4 @@ The web-based flamegraph viewer and GitHub Pages showcase (`https://onlybugs05.g
 
 ## 📬 Feedback & Reporting Barriers
 
-If you encounter accessibility barriers or have suggestions for improvement, please open an issue on GitHub or reach out to `onlybugs05@gmail.com`.
+If you encounter accessibility barriers or have suggestions for improvement, please open an issue on GitHub or reach out to `contact@hrushikeshjetti.dev`.

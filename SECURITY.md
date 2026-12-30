@@ -19,7 +19,7 @@ If you discover a potential vulnerability in `sol-flame` (such as improper ELF p
 
 1. **Do not open a public issue.**
 2. Use **[GitHub Private Vulnerability Reporting](https://github.com/onlybugs05/sol-flame/security/advisories/new)** to submit your report confidentially.
-3. Alternatively, email the maintainer directly at: **`onlybugs05@gmail.com`**.
+3. Alternatively, email the maintainer directly at: **`contact@hrushikeshjetti.dev`**.
 
 ### What to Include
 

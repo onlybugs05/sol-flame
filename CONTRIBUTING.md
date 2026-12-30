@@ -6,7 +6,7 @@ Thank you for your interest in improving `sol-flame`! We welcome contributions f
 
 ## 🧭 Code of Conduct
 
-All contributors and maintainers are expected to adhere to our [Code of Conduct](CODE_OF_CONDUCT.md). Please report unacceptable behavior to `onlybugs05@gmail.com`.
+All contributors and maintainers are expected to adhere to our [Code of Conduct](CODE_OF_CONDUCT.md). Please report unacceptable behavior to `contact@hrushikeshjetti.dev`.
 
 ---
 
