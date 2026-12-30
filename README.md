@@ -297,10 +297,14 @@ For detailed technical specifications, explore the [`docs/`](docs/) directory:
 - [32KB Heap Sentinel Guide](docs/HEAP_SENTINEL.md) &mdash; Runtime bump allocator tracking and Solana 32KB heap boundary enforcement.
 - [Anchor vs Pinocchio Benchmarks](docs/BENCHMARKS.md) &mdash; Empirical case study demonstrating >57% CU reduction via zero-copy optimization.
 
-### Related Solana Tooling & Guides
-- **Free SOL ↔ Lamports, Rent & Priority Fee Calculator:** [onlybugs05.xyz/tools/solana-unit-converter/](https://onlybugs05.xyz/tools/solana-unit-converter/)
-- **Pure-Rust PDA Derivation & Ed25519 Curve Check Guide:** [onlybugs05.xyz/posts/solana-pda-ed25519-curve-check-rust/](https://onlybugs05.xyz/posts/solana-pda-ed25519-curve-check-rust/)
-- **SolTerm — Pure-Rust Solana TUI & `--json` CLI:** [kits.onlybugs05.xyz/solterm-rust-solana-tui/](https://kits.onlybugs05.xyz/solterm-rust-solana-tui/)
+### Source Kits & Related Solana Tooling
+
+- **[SolTerm — Pure-Rust Solana TUI & `--json` CLI (`$29`, MIT)](https://kits.onlybugs05.xyz/solterm-rust-solana-tui/)** — zero `solana-cli`, offline Ed25519 & PDA deriver (`6/6 cargo test`)
+- **[SolSight RWA Mobile Kit (`$59`)](https://kits.onlybugs05.xyz/solsight-rwa-mobile-kit/)** — Expo Solana MWA Android app + Express TS proxy keeping API keys off the APK
+- **[All-Access Bundle (`$99`, all 6 kits — `$245` standalone value)](https://kits.onlybugs05.xyz/all-access-bundle/)** — includes `tickstream`, `Hypernova`, `SolSight`, `Lighter`, `SolTerm` & `Catalyst-X`
+- **Free tools & guides:** [SOL ↔ Lamports, Rent & Priority Fee Calculator](https://onlybugs05.xyz/tools/solana-unit-converter/) · [Pure-Rust PDA Derivation & Ed25519 Curve Check Guide](https://onlybugs05.xyz/posts/solana-pda-ed25519-curve-check-rust/)
+
+![SolTerm pure-Rust Solana TUI preview](https://kits.onlybugs05.xyz/proof/solterm-tui-preview.png)
 
 ---
 
